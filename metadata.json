@@ -1,0 +1,6 @@
+{
+  "name": "Free IT Solution - C&F Manager",
+  "description": "Business management platform for Clearing & Forwarding (C&F) Agents in Bangladesh covering clients, port shipments, billing, follow-ups, and office expenses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
